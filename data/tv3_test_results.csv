@@ -1,0 +1,6 @@
+test_id,category,scenario,expected_result,actual_result,status,recovery_time_seconds,steps
+TC11,Recovery,Forgot password,Verified recovery required,,PENDING,,
+TC12,Recovery,Lost MFA device,Recovery verification required,,PENDING,,
+TC13,Recovery,Verified recovery request,APPROVED,APPROVED,PASS,,
+TC14,Security,Recovery without identity verification,DENIED,DENIED,PASS,,
+TC15,Backup and Restore,Restore database backup,Restore successful,Verification 4 of 4 passed,PASS,3.270401,
