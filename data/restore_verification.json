@@ -1,0 +1,36 @@
+{
+    "test_id": "TC15",
+    "timestamp": "2026-12-31T13:52:50.429234",
+    "source_database": "keycloak",
+    "restored_database": "keycloak_restore_test",
+    "total_checks": 4,
+    "passed_checks": 4,
+    "verification_rate": 100.0,
+    "verification_status": "PASS",
+    "results": [
+        {
+            "component": "Realm",
+            "original_count": 1,
+            "restored_count": 1,
+            "status": "PASS"
+        },
+        {
+            "component": "Users",
+            "original_count": 3,
+            "restored_count": 3,
+            "status": "PASS"
+        },
+        {
+            "component": "Roles",
+            "original_count": 6,
+            "restored_count": 6,
+            "status": "PASS"
+        },
+        {
+            "component": "Role mappings",
+            "original_count": 6,
+            "restored_count": 6,
+            "status": "PASS"
+        }
+    ]
+}
