@@ -1,0 +1,9 @@
+[
+    {
+        "username": "student01",
+        "student_id": "SV001",
+        "full_name": "Student Test",
+        "email": "student01@example.com",
+        "status": "active"
+    }
+]

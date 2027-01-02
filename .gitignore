@@ -1,0 +1,23 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Backup data
+backups/
+*.sql
+*.dump
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Recovery audit logs
+logs/*.jsonl
